@@ -124,5 +124,5 @@ Open this link in your browser to use BingeLog.
 
 ## Demo
 
-**Video Walkthrough:** [Insert video walkthrough link here]()
+**Video Walkthrough:** https://drive.google.com/file/d/1Y0gUyMuyP8gj_7wN1oc842RT9kudYpuv/view?usp=sharing 
 
